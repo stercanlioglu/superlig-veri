@@ -10,6 +10,7 @@ oyuncu,expected_goals_per_90,Expected goals (xG) per 90,Goals per 90,Attacking
 oyuncu,expected_goalsontarget,Expected goals on target (xGOT),Goals,Attacking
 oyuncu,ontarget_scoring_att,Shots on target per 90,Shots on target,Attacking
 oyuncu,total_scoring_att,Shots per 90,Shot conversion rate,Attacking
+oyuncu,touches_in_opp_box,Touches in opposition box per 90,Touches in opposition box,Attacking
 oyuncu,accurate_pass,Accurate passes per 90,Pass success,Attacking
 oyuncu,big_chance_created,Big chances created,Total assists,Attacking
 oyuncu,total_att_assist,Chances created,Chances created per 90,Attacking
