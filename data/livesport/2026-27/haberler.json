@@ -1,25 +1,6 @@
 {
- "cekildi": "2026-11-30 17:05 UTC",
+ "cekildi": "2026-12-02 00:02 UTC",
  "maclar": [
-  {
-   "mid": "biJZgBcl",
-   "tarih": "2026-11-30 18:00",
-   "ev": "Besiktas",
-   "dep": "Galatasaray",
-   "ev_ad": "Beşiktaş",
-   "dep_ad": "Galatasaray",
-   "hafta": "13. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/besiktas-IDmErJCR/galatasaray-riaqqurF/haberler/?mid=biJZgBcl",
-   "onizleme": true,
-   "eksik": [
-    {
-     "takim": null,
-     "oyuncu": "Emirhan Topcu",
-     "durum": "supheli",
-     "neden": "sakatlık"
-    }
-   ]
-  },
   {
    "mid": "GleHQ9YP",
    "tarih": "2026-12-04 17:00",
@@ -29,6 +10,42 @@
    "dep_ad": "Rizespor",
    "hafta": "14. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/galatasaray-riaqqurF/rizespor-EFRnJdkr/haberler/?mid=GleHQ9YP",
+   "onizleme": false,
+   "eksik": []
+  },
+  {
+   "mid": "Of8V26tJ",
+   "tarih": "2026-12-05 10:30",
+   "ev": "Konyaspor",
+   "dep": "Gaziantep",
+   "ev_ad": "Konyaspor",
+   "dep_ad": "Gaziantep FK",
+   "hafta": "14. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/konyaspor-YazuCbCE/gaziantep-fk-ITkIKZ7q/haberler/?mid=Of8V26tJ",
+   "onizleme": false,
+   "eksik": []
+  },
+  {
+   "mid": "841F6lsf",
+   "tarih": "2026-12-05 13:00",
+   "ev": "Amedspor",
+   "dep": "Alanyaspor",
+   "ev_ad": "Amedspor",
+   "dep_ad": "Alanyaspor",
+   "hafta": "14. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/amedspor-EHdgkFvm/alanyaspor-IcN8oPcJ/haberler/?mid=841F6lsf",
+   "onizleme": false,
+   "eksik": []
+  },
+  {
+   "mid": "zi378ACs",
+   "tarih": "2026-12-05 16:00",
+   "ev": "Buyuksehyr",
+   "dep": "Fenerbahce",
+   "ev_ad": "Başakşehir",
+   "dep_ad": "Fenerbahçe",
+   "hafta": "14. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/basaksehir-YqP5NmC1/fenerbahce-MsbmracL/haberler/?mid=zi378ACs",
    "onizleme": false,
    "eksik": []
   }
