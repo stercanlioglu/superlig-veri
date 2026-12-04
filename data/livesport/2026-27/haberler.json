@@ -1,5 +1,5 @@
 {
- "cekildi": "2026-12-03 05:13 UTC",
+ "cekildi": "2026-12-04 06:06 UTC",
  "maclar": [
   {
    "mid": "GleHQ9YP",
@@ -29,8 +29,15 @@
    "dep_ad": "Gaziantep FK",
    "hafta": "14. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/konyaspor-YazuCbCE/gaziantep-fk-ITkIKZ7q/haberler/?mid=Of8V26tJ",
-   "onizleme": false,
-   "eksik": []
+   "onizleme": true,
+   "eksik": [
+    {
+     "takim": null,
+     "oyuncu": "Abakar Sylla",
+     "durum": "supheli",
+     "neden": "diğer"
+    }
+   ]
   },
   {
    "mid": "841F6lsf",
@@ -41,8 +48,15 @@
    "dep_ad": "Alanyaspor",
    "hafta": "14. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/amedspor-EHdgkFvm/alanyaspor-IcN8oPcJ/haberler/?mid=841F6lsf",
-   "onizleme": false,
-   "eksik": []
+   "onizleme": true,
+   "eksik": [
+    {
+     "takim": null,
+     "oyuncu": "Lumbardh",
+     "durum": "supheli",
+     "neden": "sakatlık"
+    }
+   ]
   },
   {
    "mid": "zi378ACs",
@@ -53,8 +67,27 @@
    "dep_ad": "Fenerbahçe",
    "hafta": "14. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/basaksehir-YqP5NmC1/fenerbahce-MsbmracL/haberler/?mid=zi378ACs",
-   "onizleme": false,
-   "eksik": []
+   "onizleme": true,
+   "eksik": [
+    {
+     "takim": null,
+     "oyuncu": "Emin Bayram",
+     "durum": "yok",
+     "neden": "sakatlık"
+    },
+    {
+     "takim": null,
+     "oyuncu": "Abbosbek Fayzullaev",
+     "durum": "yok",
+     "neden": "sakatlık"
+    },
+    {
+     "takim": null,
+     "oyuncu": "Nathan Ake",
+     "durum": "yok",
+     "neden": "sakatlık"
+    }
+   ]
   },
   {
    "mid": "KbafJRQa",
@@ -101,6 +134,18 @@
    "dep_ad": "Çorum",
    "hafta": "14. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/trabzonspor-MmsYDc03/corum-fk-0vne21BK/haberler/?mid=vVKkjTdD",
+   "onizleme": false,
+   "eksik": []
+  },
+  {
+   "mid": "6yDyEWlK",
+   "tarih": "2026-12-07 17:00",
+   "ev": "Kasimpasa",
+   "dep": "Goztep",
+   "ev_ad": "Kasımpaşa",
+   "dep_ad": "Göztepe",
+   "hafta": "14. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/kasimpasa-dOlaIG4l/goztepe-0MJlDkrA/haberler/?mid=6yDyEWlK",
    "onizleme": false,
    "eksik": []
   }
