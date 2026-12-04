@@ -1,0 +1,43 @@
+name: Maç sonuçları (15 dk)
+
+# Biten maçların skorunu 15 dakikada bir kontrol eder; yeni sonuç varsa data/canli/sonuclar.json'u günceller.
+# Uygulamadaki "Kuponlarım" bölümü bu dosyayı okuyup kuponları sonuçlandırır.
+# Modeli ve index.html'i değiştirmez (onlar "Süper Lig veri" + "Uygulama güncelle" ile günde bir güncellenir).
+# TFF'ye yalnız bir maçın bitmesi beklenen saatlerde bakılır (bkz. sonuc.py); öbür turlarda istek yapılmaz.
+on:
+  schedule:
+    - cron: "7,22,37,52 9-23 * * *"    # UTC; Türkiye saatiyle 12:07 - 02:52 arası her 15 dakikada
+  workflow_dispatch:
+  push:                                # betik ya da bu dosya değişince bir kez çalışır
+    branches: [main]
+    paths: [sonuc.py, .github/workflows/sonuc.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sonuc
+  cancel-in-progress: false
+
+jobs:
+  sonuc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Biten maçların skorunu al
+        run: python3 sonuc.py
+      - name: Yeni sonuç varsa kaydet
+        run: |
+          git add data/canli/sonuclar.json
+          if git diff --cached --quiet; then echo "yeni sonuç yok"; exit 0; fi
+          git config user.name "veri-bot"
+          git config user.email "veri-bot@users.noreply.github.com"
+          git commit -m "maç sonucu işlendi $(date -u +'%F %H:%M') UTC"
+          # gönderme: araya başka bir kayıt girdiyse üstüne al, geçici hata olursa yeniden dene
+          ok=0
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push; then ok=1; break; fi
+            echo "::warning::kaydetme denemesi $i başarısız, yeniden denenecek"; sleep $((i * 10))
+          done
+          [ "$ok" = 1 ] || { echo "::error::Sonuç dosyası depoya gönderilemedi (3 deneme)"; exit 1; }
