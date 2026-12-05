@@ -1,5 +1,7 @@
 # Biten maçların skorunu TFF'nin hafta sayfasından alır ve data/canli/sonuclar.json dosyasına yazar.
-# 15 dakikada bir çalışır (.github/workflows/sonuc.yml). Uygulamadaki "Kuponlarım" bölümü bu dosyayı okuyup
+# 15 dakikada bir çalışır: asıl olarak kullanıcının hep açık bilgisayarındaki zamanlanmış görev (sonuc_gorev.py) çalıştırır;
+# .github/workflows/sonuc.yml yedektir (GitHub'ın zamanlayıcısı sık turları saatlerce geciktiriyor).
+# Uygulamadaki "Kuponlarım" bölümü bu dosyayı okuyup
 # kuponları sonuçlandırır. Modeli ve index.html'i değiştirmez; onlar günlük işle güncellenir.
 #
 # TFF'ye yalnız gerektiğinde bakılır: bir maçın başlamasının üstünden en az BEKLE dakika geçmiş ve skoru
@@ -10,7 +12,8 @@ import csv, datetime, html, json, os, re, subprocess, sys, urllib.request
 SEZON = "2026-27"
 BEKLE = 135     # dk: başlama saatinden sonra en az bu kadar geçmeden skor "maç bitti" sayılmaz (devam eden maç yazılmasın)
 TEKRAR = 45     # dk: skor yazıldıktan sonra bu kadar süre yeniden bakılır (düzeltme olursa yakalansın)
-IZLE = 360      # dk: başlama saatinden sonra en çok bu kadar süre bakılır; sonrası günlük işe kalır
+SIK = 360       # dk: başlama saatinden sonraki ilk 6 saat her turda bakılır
+IZLE = 2880     # dk: sonrasında 2 güne kadar yalnız saat başı turlarında bakılır; ondan sonrası günlük işe kalır
 KOK = os.path.dirname(os.path.abspath(__file__))
 MACLAR = os.path.join(KOK, "data", "temiz", SEZON, "maclar.csv")          # günlük işin kesinleştirdiği sonuçlar
 HAFTA = os.path.join(KOK, "data", "tff", SEZON, "hafta")                  # günlük işin kaydettiği hafta sayfaları (maç saatleri)
@@ -74,7 +77,8 @@ def main():
     sonuc = {str(m[5]): m for m in onceki if len(m) == 6}
     sonuc.update(kesin)
     # 3) hangi haftalara bakılacak: başlamasının üstünden BEKLE dk geçmiş, skoru henüz yok (ya da yeni yazılmış) maçlar
-    bak = {w for mid, (w, bas) in fiks.items() if mid not in kesin and BEKLE <= dk(bas) <= IZLE and (mid not in sonuc or dk(bas) <= BEKLE + TEKRAR)}
+    bak = {w for mid, (w, bas) in fiks.items() if mid not in kesin and BEKLE <= dk(bas) <= IZLE
+           and (mid not in sonuc or dk(bas) <= BEKLE + TEKRAR) and (dk(bas) <= SIK or an.minute < 15)}
     print(f"saat (TR) {an:%Y-%m-%d %H:%M} | fikstürde {len(fiks)} maç | kayıtlı sonuç {len(sonuc)} | bakılacak hafta: {sorted(bak) or 'yok'}")
     # 4) TFF'den o haftaların sayfası (hafta başına tek istek)
     for w in sorted(bak):
