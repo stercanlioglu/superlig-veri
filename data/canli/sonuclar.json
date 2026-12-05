@@ -1,4 +1,4 @@
-{"guncel":"2026-12-04T16:01:42Z","sezon":"2026-27","maclar":[
+{"guncel":"2026-12-05T17:54:48Z","sezon":"2026-27","maclar":[
 ["2026-08-14","Galatasaray","Çorum FK",2,2,317790],
 ["2026-08-15","Gaziantep FK","Alanyaspor",1,1,317784],
 ["2026-08-15","Kasımpaşa","Trabzonspor",1,1,317785],
@@ -115,5 +115,8 @@
 ["2026-11-29","Çorum FK","Kocaelispor",0,1,317897],
 ["2026-11-29","Fenerbahçe","Erzurumspor FK",3,0,317898],
 ["2026-11-30","Göztepe","Trabzonspor",0,1,317896],
-["2026-11-30","Beşiktaş","Galatasaray",1,1,317899]
+["2026-11-30","Beşiktaş","Galatasaray",1,1,317899],
+["2026-12-04","Galatasaray","Rizespor",3,2,317907],
+["2026-12-05","Amedspor","Alanyaspor",1,1,317904],
+["2026-12-05","Konyaspor","Gaziantep FK",2,0,317906]
 ]}
