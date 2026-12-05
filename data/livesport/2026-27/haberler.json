@@ -1,63 +1,6 @@
 {
- "cekildi": "2026-12-04 10:38 UTC",
+ "cekildi": "2026-12-05 14:32 UTC",
  "maclar": [
-  {
-   "mid": "GleHQ9YP",
-   "tarih": "2026-12-04 17:00",
-   "ev": "Galatasaray",
-   "dep": "Rizespor",
-   "ev_ad": "Galatasaray",
-   "dep_ad": "Rizespor",
-   "hafta": "14. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/galatasaray-riaqqurF/rizespor-EFRnJdkr/haberler/?mid=GleHQ9YP",
-   "onizleme": true,
-   "eksik": [
-    {
-     "takim": null,
-     "oyuncu": "Can Bozdoğan",
-     "durum": "yok",
-     "neden": "diğer"
-    }
-   ]
-  },
-  {
-   "mid": "Of8V26tJ",
-   "tarih": "2026-12-05 10:30",
-   "ev": "Konyaspor",
-   "dep": "Gaziantep",
-   "ev_ad": "Konyaspor",
-   "dep_ad": "Gaziantep FK",
-   "hafta": "14. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/konyaspor-YazuCbCE/gaziantep-fk-ITkIKZ7q/haberler/?mid=Of8V26tJ",
-   "onizleme": true,
-   "eksik": [
-    {
-     "takim": null,
-     "oyuncu": "Abakar Sylla",
-     "durum": "supheli",
-     "neden": "diğer"
-    }
-   ]
-  },
-  {
-   "mid": "841F6lsf",
-   "tarih": "2026-12-05 13:00",
-   "ev": "Amedspor",
-   "dep": "Alanyaspor",
-   "ev_ad": "Amedspor",
-   "dep_ad": "Alanyaspor",
-   "hafta": "14. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/amedspor-EHdgkFvm/alanyaspor-IcN8oPcJ/haberler/?mid=841F6lsf",
-   "onizleme": true,
-   "eksik": [
-    {
-     "takim": null,
-     "oyuncu": "Lumbardh",
-     "durum": "supheli",
-     "neden": "sakatlık"
-    }
-   ]
-  },
   {
    "mid": "zi378ACs",
    "tarih": "2026-12-05 16:00",
@@ -98,8 +41,15 @@
    "dep_ad": "Kocaelispor",
    "hafta": "14. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/erzurumspor-fk-xQZ3CpVE/kocaelispor-hfvQIzKf/haberler/?mid=KbafJRQa",
-   "onizleme": false,
-   "eksik": []
+   "onizleme": true,
+   "eksik": [
+    {
+     "takim": null,
+     "oyuncu": "Nihad Mujakic",
+     "durum": "supheli",
+     "neden": "sakatlık"
+    }
+   ]
   },
   {
    "mid": "CYenLmdm",
@@ -110,8 +60,15 @@
    "dep_ad": "Samsunspor",
    "hafta": "14. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/besiktas-IDmErJCR/samsunspor-pSc6z7bf/haberler/?mid=CYenLmdm",
-   "onizleme": false,
-   "eksik": []
+   "onizleme": true,
+   "eksik": [
+    {
+     "takim": null,
+     "oyuncu": "Celil Yuksel",
+     "durum": "supheli",
+     "neden": "sakatlık"
+    }
+   ]
   },
   {
    "mid": "GU4N4SB6",
@@ -122,8 +79,27 @@
    "dep_ad": "Eyüpspor",
    "hafta": "14. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/genclerbirligi-GOPqBIRK/eyupspor-276zKCgt/haberler/?mid=GU4N4SB6",
-   "onizleme": false,
-   "eksik": []
+   "onizleme": true,
+   "eksik": [
+    {
+     "takim": null,
+     "oyuncu": "Ensar Cavusoglu",
+     "durum": "yok",
+     "neden": "diğer"
+    },
+    {
+     "takim": null,
+     "oyuncu": "Bilal Boutobba",
+     "durum": "supheli",
+     "neden": "diğer"
+    },
+    {
+     "takim": null,
+     "oyuncu": "Lenny Pintor’un",
+     "durum": "supheli",
+     "neden": "diğer"
+    }
+   ]
   },
   {
    "mid": "vVKkjTdD",
