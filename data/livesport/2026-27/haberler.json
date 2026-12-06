@@ -1,106 +1,6 @@
 {
- "cekildi": "2026-12-05 14:32 UTC",
+ "cekildi": "2026-12-06 14:34 UTC",
  "maclar": [
-  {
-   "mid": "zi378ACs",
-   "tarih": "2026-12-05 16:00",
-   "ev": "Buyuksehyr",
-   "dep": "Fenerbahce",
-   "ev_ad": "Başakşehir",
-   "dep_ad": "Fenerbahçe",
-   "hafta": "14. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/basaksehir-YqP5NmC1/fenerbahce-MsbmracL/haberler/?mid=zi378ACs",
-   "onizleme": true,
-   "eksik": [
-    {
-     "takim": null,
-     "oyuncu": "Emin Bayram",
-     "durum": "yok",
-     "neden": "sakatlık"
-    },
-    {
-     "takim": null,
-     "oyuncu": "Abbosbek Fayzullaev",
-     "durum": "yok",
-     "neden": "sakatlık"
-    },
-    {
-     "takim": null,
-     "oyuncu": "Nathan Ake",
-     "durum": "yok",
-     "neden": "sakatlık"
-    }
-   ]
-  },
-  {
-   "mid": "KbafJRQa",
-   "tarih": "2026-12-06 10:30",
-   "ev": "Erzurum BB",
-   "dep": "Kocaelispor",
-   "ev_ad": "Erzurumspor",
-   "dep_ad": "Kocaelispor",
-   "hafta": "14. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/erzurumspor-fk-xQZ3CpVE/kocaelispor-hfvQIzKf/haberler/?mid=KbafJRQa",
-   "onizleme": true,
-   "eksik": [
-    {
-     "takim": null,
-     "oyuncu": "Nihad Mujakic",
-     "durum": "supheli",
-     "neden": "sakatlık"
-    }
-   ]
-  },
-  {
-   "mid": "CYenLmdm",
-   "tarih": "2026-12-06 13:00",
-   "ev": "Besiktas",
-   "dep": "Samsunspor",
-   "ev_ad": "Beşiktaş",
-   "dep_ad": "Samsunspor",
-   "hafta": "14. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/besiktas-IDmErJCR/samsunspor-pSc6z7bf/haberler/?mid=CYenLmdm",
-   "onizleme": true,
-   "eksik": [
-    {
-     "takim": null,
-     "oyuncu": "Celil Yuksel",
-     "durum": "supheli",
-     "neden": "sakatlık"
-    }
-   ]
-  },
-  {
-   "mid": "GU4N4SB6",
-   "tarih": "2026-12-06 13:00",
-   "ev": "Genclerbirligi",
-   "dep": "Eyupspor",
-   "ev_ad": "Gençlerbirliği",
-   "dep_ad": "Eyüpspor",
-   "hafta": "14. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/genclerbirligi-GOPqBIRK/eyupspor-276zKCgt/haberler/?mid=GU4N4SB6",
-   "onizleme": true,
-   "eksik": [
-    {
-     "takim": null,
-     "oyuncu": "Ensar Cavusoglu",
-     "durum": "yok",
-     "neden": "diğer"
-    },
-    {
-     "takim": null,
-     "oyuncu": "Bilal Boutobba",
-     "durum": "supheli",
-     "neden": "diğer"
-    },
-    {
-     "takim": null,
-     "oyuncu": "Lenny Pintor’un",
-     "durum": "supheli",
-     "neden": "diğer"
-    }
-   ]
-  },
   {
    "mid": "vVKkjTdD",
    "tarih": "2026-12-06 16:00",
@@ -110,8 +10,15 @@
    "dep_ad": "Çorum",
    "hafta": "14. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/trabzonspor-MmsYDc03/corum-fk-0vne21BK/haberler/?mid=vVKkjTdD",
-   "onizleme": false,
-   "eksik": []
+   "onizleme": true,
+   "eksik": [
+    {
+     "takim": null,
+     "oyuncu": "Franculino",
+     "durum": "yok",
+     "neden": "sakatlık"
+    }
+   ]
   },
   {
    "mid": "6yDyEWlK",
