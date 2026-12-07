@@ -1,34 +1,15 @@
 {
- "cekildi": "2026-12-06 14:34 UTC",
+ "cekildi": "2026-12-07 17:11 UTC",
  "maclar": [
   {
-   "mid": "vVKkjTdD",
-   "tarih": "2026-12-06 16:00",
-   "ev": "Trabzonspor",
-   "dep": "Corum",
-   "ev_ad": "Trabzonspor",
-   "dep_ad": "Çorum",
-   "hafta": "14. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/trabzonspor-MmsYDc03/corum-fk-0vne21BK/haberler/?mid=vVKkjTdD",
-   "onizleme": true,
-   "eksik": [
-    {
-     "takim": null,
-     "oyuncu": "Franculino",
-     "durum": "yok",
-     "neden": "sakatlık"
-    }
-   ]
-  },
-  {
-   "mid": "6yDyEWlK",
-   "tarih": "2026-12-07 17:00",
-   "ev": "Kasimpasa",
-   "dep": "Goztep",
-   "ev_ad": "Kasımpaşa",
-   "dep_ad": "Göztepe",
-   "hafta": "14. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/kasimpasa-dOlaIG4l/goztepe-0MJlDkrA/haberler/?mid=6yDyEWlK",
+   "mid": "xxorUruI",
+   "tarih": "2026-12-11 17:00",
+   "ev": "Corum",
+   "dep": "Amedspor",
+   "ev_ad": "Çorum",
+   "dep_ad": "Amedspor",
+   "hafta": "15. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/corum-fk-0vne21BK/amedspor-EHdgkFvm/haberler/?mid=xxorUruI",
    "onizleme": false,
    "eksik": []
   }
