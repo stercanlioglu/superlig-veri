@@ -1,5 +1,5 @@
 {
- "cekildi": "2026-12-07 17:11 UTC",
+ "cekildi": "2026-12-08 16:54 UTC",
  "maclar": [
   {
    "mid": "xxorUruI",
@@ -10,6 +10,42 @@
    "dep_ad": "Amedspor",
    "hafta": "15. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/corum-fk-0vne21BK/amedspor-EHdgkFvm/haberler/?mid=xxorUruI",
+   "onizleme": false,
+   "eksik": []
+  },
+  {
+   "mid": "nVM7p4Pb",
+   "tarih": "2026-12-12 10:30",
+   "ev": "Erzurum BB",
+   "dep": "Kasimpasa",
+   "ev_ad": "Erzurumspor",
+   "dep_ad": "Kasımpaşa",
+   "hafta": "15. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/erzurumspor-fk-xQZ3CpVE/kasimpasa-dOlaIG4l/haberler/?mid=nVM7p4Pb",
+   "onizleme": false,
+   "eksik": []
+  },
+  {
+   "mid": "lYuKZnBt",
+   "tarih": "2026-12-12 13:00",
+   "ev": "Alanyaspor",
+   "dep": "Samsunspor",
+   "ev_ad": "Alanyaspor",
+   "dep_ad": "Samsunspor",
+   "hafta": "15. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/alanyaspor-IcN8oPcJ/samsunspor-pSc6z7bf/haberler/?mid=lYuKZnBt",
+   "onizleme": false,
+   "eksik": []
+  },
+  {
+   "mid": "0x1AFqQO",
+   "tarih": "2026-12-12 16:00",
+   "ev": "Eyupspor",
+   "dep": "Galatasaray",
+   "ev_ad": "Eyüpspor",
+   "dep_ad": "Galatasaray",
+   "hafta": "15. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/eyupspor-276zKCgt/galatasaray-riaqqurF/haberler/?mid=0x1AFqQO",
    "onizleme": false,
    "eksik": []
   }
