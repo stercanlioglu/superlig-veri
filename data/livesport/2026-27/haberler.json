@@ -1,5 +1,5 @@
 {
- "cekildi": "2026-12-08 19:34 UTC",
+ "cekildi": "2026-12-09 13:12 UTC",
  "maclar": [
   {
    "mid": "xxorUruI",
@@ -46,6 +46,42 @@
    "dep_ad": "Galatasaray",
    "hafta": "15. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/eyupspor-276zKCgt/galatasaray-riaqqurF/haberler/?mid=0x1AFqQO",
+   "onizleme": false,
+   "eksik": []
+  },
+  {
+   "mid": "v5JanQfn",
+   "tarih": "2026-12-13 10:30",
+   "ev": "Kocaelispor",
+   "dep": "Genclerbirligi",
+   "ev_ad": "Kocaelispor",
+   "dep_ad": "Gençlerbirliği",
+   "hafta": "15. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/kocaelispor-hfvQIzKf/genclerbirligi-GOPqBIRK/haberler/?mid=v5JanQfn",
+   "onizleme": false,
+   "eksik": []
+  },
+  {
+   "mid": "UBszW4A5",
+   "tarih": "2026-12-13 13:00",
+   "ev": "Goztep",
+   "dep": "Konyaspor",
+   "ev_ad": "Göztepe",
+   "dep_ad": "Konyaspor",
+   "hafta": "15. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/goztepe-0MJlDkrA/konyaspor-YazuCbCE/haberler/?mid=UBszW4A5",
+   "onizleme": false,
+   "eksik": []
+  },
+  {
+   "mid": "MovSXQug",
+   "tarih": "2026-12-13 13:00",
+   "ev": "Rizespor",
+   "dep": "Buyuksehyr",
+   "ev_ad": "Rizespor",
+   "dep_ad": "Başakşehir",
+   "hafta": "15. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/rizespor-EFRnJdkr/basaksehir-YqP5NmC1/haberler/?mid=MovSXQug",
    "onizleme": false,
    "eksik": []
   }
