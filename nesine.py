@@ -30,6 +30,7 @@ for e in ea:
     if not ev or not dep: continue                       # iki takım da Süper Lig takımı değilse (kupa vb. dahil) atla
     mk, mbs = {}, {}
     for m in e.get("MA", []):
+        if m.get("MS") == 0: continue                    # kapalı (askıya alınmış) pazar: son oranıyla listelenir ama oynanamaz; iddaa.com bunları hiç göstermez
         mk.setdefault((m["MTID"], m.get("SOV", 0.0)), [o["O"] for o in m.get("OCA", [])])
         mbs[m["MTID"]] = max(mbs.get(m["MTID"], 1), int(m.get("MBS") or 1))
     def g(k, i):   # Nesine kapalı seçeneği 1,00 olarak verir -> boş
@@ -50,6 +51,7 @@ for e in ea:
                  "ham": json.dumps({f"{k[0]}|{k[1]}": v for k, v in mk.items()}, separators=(",", ":")), "cekildi": simdi})
 G = pd.DataFrame(rows).sort_values(["tarih", "saat", "ev"]) if rows else pd.DataFrame()
 G.to_csv(f"{OUT}/guncel.csv", index=False)
+json.dump({"cekildi": simdi, "mac": len(G)}, open(f"{OUT}/bilgi.json", "w", encoding="utf-8"))      # maç yokken de çekim zamanı bilinsin (motor iddaa.com ile karşılaştırır)
 print("Süper Lig maçı:", len(G)); print(G[["tarih", "saat", "ev", "dep", "ms1", "msx", "ms2", "alt25", "ust25"]].to_string(index=False) if len(G) else "")
 
 # geçmiş: ana oranlar değiştiyse yeni satır (açılıştan kapanışa oran hareketi)

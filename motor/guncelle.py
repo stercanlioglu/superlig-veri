@@ -202,11 +202,38 @@ J["pg"] = {"matches": matches, "pcols": ["id", "ad", "takim", "mac", "ilk11", "d
                         None if pd.isna(r.puan) else int(r.puan), round(float(r.sure), 2), *fmo.get(r.id, (None, None, None))] for r in R.itertuples()],
            "tm_n": {t: len(v) for t, v in tm.items()}, "prior": round(float(prior), 3)}
 
-# ---------- Nesine güncel oranları (nesine.py çıktısı varsa) ----------
-NP = f"{ROOT}/data/nesine/{SEZON}/guncel.csv"; J.pop("nesine", None)
-if os.path.exists(NP) and os.path.getsize(NP) > 10:
-    NS = pd.read_csv(NP); f = lambda *c: [None if pd.isna(x) else float(x) for x in c]
-    J["nesine"] = {"tarih": str(NS.cekildi.max()), "maclar": [{"t": r.tarih, "s": r.saat, "h": r.ev, "a": r.dep, "ms": f(r.ms1, r.msx, r.ms2),
+# ---------- Güncel bahis oranları: iddaa.com (iddaa.py); alınamadıysa Nesine (nesine.py) ----------
+# Sayfa iddaa.com'daki oranı gösterir. İki site aynı resmî bülteni yayınlar ama iddaa.com'daki "Kral Oran" Nesine'deki standart oranın
+# yaklaşık 1,026 katıdır. Sayfa veriyi "nesine" anahtarında bekler (ad eski kaldı); "kaynak" alanı oranların hangi siteden
+# geldiğini söyler ve "nesine" ise sayfa her sekmede uyarı gösterir. iddaa.com verisi şu durumlarda kullanılmaz: çekici hiç
+# çalışmadıysa, bir Süper Lig maçının takım adını eşleyemediyse ya da son çekimi Nesine'ninkinden 6 saatten eski kaldıysa.
+def _oran_oku(klasor):
+    yol = f"{ROOT}/data/{klasor}/{SEZON}"; b = None
+    try: b = json.load(open(f"{yol}/bilgi.json", encoding="utf-8"))
+    except (OSError, ValueError): pass
+    d = pd.read_csv(f"{yol}/guncel.csv") if os.path.exists(f"{yol}/guncel.csv") and os.path.getsize(f"{yol}/guncel.csv") > 10 else None
+    return d, b
+_zaman = lambda s: datetime.strptime(str(s)[:16], "%Y-%m-%d %H:%M")
+IDD, IB = _oran_oku("iddaa"); NES, NB = _oran_oku("nesine"); J.pop("nesine", None)
+nes_t = (NB or {}).get("cekildi") or (str(NES.cekildi.max()) if NES is not None else None)
+if IB is None: iddaa_sorun = "çekici çalışmamış (bilgi.json yok)"
+elif IB.get("eslesmeyen"): iddaa_sorun = "eşleşmeyen takım adı: " + "; ".join(IB["eslesmeyen"])
+elif nes_t and (_zaman(nes_t) - _zaman(IB["cekildi"])).total_seconds() > 6 * 3600: iddaa_sorun = f"son çekim eski ({IB['cekildi']}; Nesine {nes_t})"
+else: iddaa_sorun = None
+KAYNAK = "iddaa" if iddaa_sorun is None else "nesine"
+NS = IDD if KAYNAK == "iddaa" else NES
+if iddaa_sorun: print("UYARI: iddaa.com oranları kullanılmadı ->", iddaa_sorun, "| Nesine'ye dönüldü")
+if IDD is not None and NES is not None and "std" in IDD:      # eşleme denetimi: iddaa.com'un standart oranı Nesine'deki oranla aynı olmalı
+    nd = {(r.ev, r.dep): [r.ms1, r.msx, r.ms2] for r in NES.itertuples()}; ayni = ortak = 0
+    for r in IDD.itertuples():
+        if (r.ev, r.dep) in nd and isinstance(r.std, str):
+            ortak += 1
+            ayni += all((a is None and pd.isna(b)) or (a is not None and pd.notna(b) and abs(a - b) < 1e-9) for a, b in zip(json.loads(r.std)["ms"], nd[(r.ev, r.dep)]))
+    print(f"iddaa.com standart oranı = Nesine oranı: {ayni}/{ortak} ortak maç")
+if NS is not None:
+    f = lambda *c: [None if pd.isna(x) else float(x) for x in c]
+    J["nesine"] = {"tarih": str(NS.cekildi.max()), "kaynak": KAYNAK, "kral": (IB or {}).get("kral_kat"),
+                   "maclar": [{"t": r.tarih, "s": r.saat, "h": r.ev, "a": r.dep, "ms": f(r.ms1, r.msx, r.ms2),
                    "au15": f(r.alt15, r.ust15), "au25": f(r.alt25, r.ust25), "au35": f(r.alt35, r.ust35), "cs": f(r.cs1x, r.cs12, r.csx2),
                    "iy": f(*(getattr(r, c, None) for c in ("iy1", "iyx", "iy2"))), "iyau15": f(*(getattr(r, c, None) for c in ("iyalt15", "iyust15"))),
                    "kg": f(*(getattr(r, c, None) for c in ("kgvar", "kgyok"))), "au45": f(*(getattr(r, c, None) for c in ("alt45", "ust45"))),
@@ -215,7 +242,7 @@ if os.path.exists(NP) and os.path.getsize(NP) > 10:
                    "skor": {k: v for k, v in (json.loads(r.skor).items() if isinstance(getattr(r, "skor", None), str) else []) if v},
                    "skormbs": int(r.skormbs) if pd.notna(getattr(r, "skormbs", None)) else 1,
                    "skorpay": None if pd.isna(getattr(r, "skorpay", None)) else float(r.skorpay)} for r in NS.itertuples()]}
-    print("Nesine maç:", len(NS))
+print("Oran kaynağı:", KAYNAK, "| maç:", 0 if NS is None else len(NS), "| iddaa.com çekimi:", (IB or {}).get("cekildi"), "| Nesine çekimi:", nes_t)
 
 # ---------- Haber etkisi: Livesport önizlemesindeki eksik oyuncular (livesport.py çıktısı varsa) ----------
 # Hücumcu eksik: kendi gol beklentisi × (1 − W × xG+xA payı). Defans/kaleci eksik: rakip gol beklentisi × (1 + W × k × süre payı).

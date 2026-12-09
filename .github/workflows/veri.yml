@@ -25,6 +25,9 @@ jobs:
       - name: Nesine oranları (engellenirse atlanır)
         continue-on-error: true
         run: python nesine.py
+      - name: iddaa.com oranları (engellenirse atlanır; motor Nesine oranına döner)
+        continue-on-error: true
+        run: python iddaa.py
       - name: Livesport maç önizlemeleri / eksik oyuncular (engellenirse atlanır)
         continue-on-error: true
         run: python livesport.py
