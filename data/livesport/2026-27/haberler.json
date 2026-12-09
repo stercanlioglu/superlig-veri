@@ -1,5 +1,5 @@
 {
- "cekildi": "2026-12-09 13:12 UTC",
+ "cekildi": "2026-12-09 19:07 UTC",
  "maclar": [
   {
    "mid": "xxorUruI",
@@ -10,8 +10,15 @@
    "dep_ad": "Amedspor",
    "hafta": "15. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/corum-fk-0vne21BK/amedspor-EHdgkFvm/haberler/?mid=xxorUruI",
-   "onizleme": false,
-   "eksik": []
+   "onizleme": true,
+   "eksik": [
+    {
+     "takim": null,
+     "oyuncu": "Berat Ozdemir",
+     "durum": "yok",
+     "neden": "diğer"
+    }
+   ]
   },
   {
    "mid": "nVM7p4Pb",
@@ -82,6 +89,18 @@
    "dep_ad": "Başakşehir",
    "hafta": "15. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/rizespor-EFRnJdkr/basaksehir-YqP5NmC1/haberler/?mid=MovSXQug",
+   "onizleme": false,
+   "eksik": []
+  },
+  {
+   "mid": "AkqjSM9U",
+   "tarih": "2026-12-13 16:00",
+   "ev": "Fenerbahce",
+   "dep": "Trabzonspor",
+   "ev_ad": "Fenerbahçe",
+   "dep_ad": "Trabzonspor",
+   "hafta": "15. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/fenerbahce-MsbmracL/trabzonspor-MmsYDc03/haberler/?mid=AkqjSM9U",
    "onizleme": false,
    "eksik": []
   }
