@@ -29,6 +29,7 @@ oyuncu,effective_clearance,Clearances per 90,Total clearances,Defending
 oyuncu,outfielder_block,Blocks per 90,Total blocks,Defending
 oyuncu,ball_recovery,Recoveries per 90,Total recoveries,Defending
 oyuncu,penalty_conceded,Penalties conceded,Total matches,Defending
+oyuncu,error_lead_to_shot,Errors led to shot,Total matches,Defending
 oyuncu,poss_won_att_3rd,Possession won final 3rd per 90,Possession won midfield per 90,Defending
 oyuncu,clean_sheet,Clean sheets,Goals conceded,Goalkeeping
 oyuncu,_save_percentage,Save percentage,Goals conceded,Goalkeeping

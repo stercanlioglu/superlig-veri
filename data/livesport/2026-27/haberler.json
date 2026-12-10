@@ -1,5 +1,5 @@
 {
- "cekildi": "2026-12-09 19:07 UTC",
+ "cekildi": "2026-12-10 21:03 UTC",
  "maclar": [
   {
    "mid": "xxorUruI",
@@ -29,8 +29,21 @@
    "dep_ad": "Kasımpaşa",
    "hafta": "15. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/erzurumspor-fk-xQZ3CpVE/kasimpasa-dOlaIG4l/haberler/?mid=nVM7p4Pb",
-   "onizleme": false,
-   "eksik": []
+   "onizleme": true,
+   "eksik": [
+    {
+     "takim": null,
+     "oyuncu": "Nihad Mujakic",
+     "durum": "supheli",
+     "neden": "diğer"
+    },
+    {
+     "takim": null,
+     "oyuncu": "Festy Ebosele",
+     "durum": "supheli",
+     "neden": "diğer"
+    }
+   ]
   },
   {
    "mid": "lYuKZnBt",
@@ -41,7 +54,7 @@
    "dep_ad": "Samsunspor",
    "hafta": "15. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/alanyaspor-IcN8oPcJ/samsunspor-pSc6z7bf/haberler/?mid=lYuKZnBt",
-   "onizleme": false,
+   "onizleme": true,
    "eksik": []
   },
   {
@@ -53,7 +66,7 @@
    "dep_ad": "Galatasaray",
    "hafta": "15. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/eyupspor-276zKCgt/galatasaray-riaqqurF/haberler/?mid=0x1AFqQO",
-   "onizleme": false,
+   "onizleme": true,
    "eksik": []
   },
   {
@@ -101,6 +114,18 @@
    "dep_ad": "Trabzonspor",
    "hafta": "15. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/fenerbahce-MsbmracL/trabzonspor-MmsYDc03/haberler/?mid=AkqjSM9U",
+   "onizleme": false,
+   "eksik": []
+  },
+  {
+   "mid": "hCc2H5eC",
+   "tarih": "2026-12-14 17:00",
+   "ev": "Gaziantep",
+   "dep": "Besiktas",
+   "ev_ad": "Gaziantep FK",
+   "dep_ad": "Beşiktaş",
+   "hafta": "15. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/gaziantep-fk-ITkIKZ7q/besiktas-IDmErJCR/haberler/?mid=hCc2H5eC",
    "onizleme": false,
    "eksik": []
   }
