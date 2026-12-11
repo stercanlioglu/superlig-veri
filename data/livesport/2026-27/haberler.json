@@ -1,25 +1,6 @@
 {
- "cekildi": "2026-12-10 21:03 UTC",
+ "cekildi": "2026-12-11 22:07 UTC",
  "maclar": [
-  {
-   "mid": "xxorUruI",
-   "tarih": "2026-12-11 17:00",
-   "ev": "Corum",
-   "dep": "Amedspor",
-   "ev_ad": "Çorum",
-   "dep_ad": "Amedspor",
-   "hafta": "15. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/corum-fk-0vne21BK/amedspor-EHdgkFvm/haberler/?mid=xxorUruI",
-   "onizleme": true,
-   "eksik": [
-    {
-     "takim": null,
-     "oyuncu": "Berat Ozdemir",
-     "durum": "yok",
-     "neden": "diğer"
-    }
-   ]
-  },
   {
    "mid": "nVM7p4Pb",
    "tarih": "2026-12-12 10:30",
@@ -78,7 +59,7 @@
    "dep_ad": "Gençlerbirliği",
    "hafta": "15. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/kocaelispor-hfvQIzKf/genclerbirligi-GOPqBIRK/haberler/?mid=v5JanQfn",
-   "onizleme": false,
+   "onizleme": true,
    "eksik": []
   },
   {
