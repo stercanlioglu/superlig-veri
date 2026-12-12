@@ -1,55 +1,6 @@
 {
- "cekildi": "2026-12-11 22:07 UTC",
+ "cekildi": "2026-12-12 20:54 UTC",
  "maclar": [
-  {
-   "mid": "nVM7p4Pb",
-   "tarih": "2026-12-12 10:30",
-   "ev": "Erzurum BB",
-   "dep": "Kasimpasa",
-   "ev_ad": "Erzurumspor",
-   "dep_ad": "Kasımpaşa",
-   "hafta": "15. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/erzurumspor-fk-xQZ3CpVE/kasimpasa-dOlaIG4l/haberler/?mid=nVM7p4Pb",
-   "onizleme": true,
-   "eksik": [
-    {
-     "takim": null,
-     "oyuncu": "Nihad Mujakic",
-     "durum": "supheli",
-     "neden": "diğer"
-    },
-    {
-     "takim": null,
-     "oyuncu": "Festy Ebosele",
-     "durum": "supheli",
-     "neden": "diğer"
-    }
-   ]
-  },
-  {
-   "mid": "lYuKZnBt",
-   "tarih": "2026-12-12 13:00",
-   "ev": "Alanyaspor",
-   "dep": "Samsunspor",
-   "ev_ad": "Alanyaspor",
-   "dep_ad": "Samsunspor",
-   "hafta": "15. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/alanyaspor-IcN8oPcJ/samsunspor-pSc6z7bf/haberler/?mid=lYuKZnBt",
-   "onizleme": true,
-   "eksik": []
-  },
-  {
-   "mid": "0x1AFqQO",
-   "tarih": "2026-12-12 16:00",
-   "ev": "Eyupspor",
-   "dep": "Galatasaray",
-   "ev_ad": "Eyüpspor",
-   "dep_ad": "Galatasaray",
-   "hafta": "15. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/eyupspor-276zKCgt/galatasaray-riaqqurF/haberler/?mid=0x1AFqQO",
-   "onizleme": true,
-   "eksik": []
-  },
   {
    "mid": "v5JanQfn",
    "tarih": "2026-12-13 10:30",
@@ -71,7 +22,7 @@
    "dep_ad": "Konyaspor",
    "hafta": "15. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/goztepe-0MJlDkrA/konyaspor-YazuCbCE/haberler/?mid=UBszW4A5",
-   "onizleme": false,
+   "onizleme": true,
    "eksik": []
   },
   {
@@ -83,7 +34,7 @@
    "dep_ad": "Başakşehir",
    "hafta": "15. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/rizespor-EFRnJdkr/basaksehir-YqP5NmC1/haberler/?mid=MovSXQug",
-   "onizleme": false,
+   "onizleme": true,
    "eksik": []
   },
   {
@@ -95,8 +46,15 @@
    "dep_ad": "Trabzonspor",
    "hafta": "15. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/fenerbahce-MsbmracL/trabzonspor-MmsYDc03/haberler/?mid=AkqjSM9U",
-   "onizleme": false,
-   "eksik": []
+   "onizleme": true,
+   "eksik": [
+    {
+     "takim": null,
+     "oyuncu": "Marco Asensio",
+     "durum": "yok",
+     "neden": "sakatlık"
+    }
+   ]
   },
   {
    "mid": "hCc2H5eC",
