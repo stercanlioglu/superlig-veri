@@ -1,61 +1,6 @@
 {
- "cekildi": "2026-12-12 20:54 UTC",
+ "cekildi": "2026-12-13 20:05 UTC",
  "maclar": [
-  {
-   "mid": "v5JanQfn",
-   "tarih": "2026-12-13 10:30",
-   "ev": "Kocaelispor",
-   "dep": "Genclerbirligi",
-   "ev_ad": "Kocaelispor",
-   "dep_ad": "Gençlerbirliği",
-   "hafta": "15. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/kocaelispor-hfvQIzKf/genclerbirligi-GOPqBIRK/haberler/?mid=v5JanQfn",
-   "onizleme": true,
-   "eksik": []
-  },
-  {
-   "mid": "UBszW4A5",
-   "tarih": "2026-12-13 13:00",
-   "ev": "Goztep",
-   "dep": "Konyaspor",
-   "ev_ad": "Göztepe",
-   "dep_ad": "Konyaspor",
-   "hafta": "15. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/goztepe-0MJlDkrA/konyaspor-YazuCbCE/haberler/?mid=UBszW4A5",
-   "onizleme": true,
-   "eksik": []
-  },
-  {
-   "mid": "MovSXQug",
-   "tarih": "2026-12-13 13:00",
-   "ev": "Rizespor",
-   "dep": "Buyuksehyr",
-   "ev_ad": "Rizespor",
-   "dep_ad": "Başakşehir",
-   "hafta": "15. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/rizespor-EFRnJdkr/basaksehir-YqP5NmC1/haberler/?mid=MovSXQug",
-   "onizleme": true,
-   "eksik": []
-  },
-  {
-   "mid": "AkqjSM9U",
-   "tarih": "2026-12-13 16:00",
-   "ev": "Fenerbahce",
-   "dep": "Trabzonspor",
-   "ev_ad": "Fenerbahçe",
-   "dep_ad": "Trabzonspor",
-   "hafta": "15. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/fenerbahce-MsbmracL/trabzonspor-MmsYDc03/haberler/?mid=AkqjSM9U",
-   "onizleme": true,
-   "eksik": [
-    {
-     "takim": null,
-     "oyuncu": "Marco Asensio",
-     "durum": "yok",
-     "neden": "sakatlık"
-    }
-   ]
-  },
   {
    "mid": "hCc2H5eC",
    "tarih": "2026-12-14 17:00",
@@ -65,7 +10,7 @@
    "dep_ad": "Beşiktaş",
    "hafta": "15. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/gaziantep-fk-ITkIKZ7q/besiktas-IDmErJCR/haberler/?mid=hCc2H5eC",
-   "onizleme": false,
+   "onizleme": true,
    "eksik": []
   }
  ]
