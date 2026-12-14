@@ -1,16 +1,28 @@
 {
- "cekildi": "2026-12-13 20:05 UTC",
+ "cekildi": "2026-12-14 22:52 UTC",
  "maclar": [
   {
-   "mid": "hCc2H5eC",
-   "tarih": "2026-12-14 17:00",
-   "ev": "Gaziantep",
-   "dep": "Besiktas",
-   "ev_ad": "Gaziantep FK",
-   "dep_ad": "Beşiktaş",
-   "hafta": "15. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/gaziantep-fk-ITkIKZ7q/besiktas-IDmErJCR/haberler/?mid=hCc2H5eC",
-   "onizleme": true,
+   "mid": "AqhtnH03",
+   "tarih": "2026-12-18 17:00",
+   "ev": "Amedspor",
+   "dep": "Goztep",
+   "ev_ad": "Amedspor",
+   "dep_ad": "Göztepe",
+   "hafta": "16. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/amedspor-EHdgkFvm/goztepe-0MJlDkrA/haberler/?mid=AqhtnH03",
+   "onizleme": false,
+   "eksik": []
+  },
+  {
+   "mid": "QsmmQZwp",
+   "tarih": "2026-12-18 17:00",
+   "ev": "Kasimpasa",
+   "dep": "Fenerbahce",
+   "ev_ad": "Kasımpaşa",
+   "dep_ad": "Fenerbahçe",
+   "hafta": "16. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/kasimpasa-dOlaIG4l/fenerbahce-MsbmracL/haberler/?mid=QsmmQZwp",
+   "onizleme": false,
    "eksik": []
   }
  ]
