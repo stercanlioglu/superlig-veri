@@ -1,5 +1,5 @@
 {
- "cekildi": "2026-12-16 01:23 UTC",
+ "cekildi": "2026-12-16 16:07 UTC",
  "maclar": [
   {
    "mid": "AqhtnH03",
@@ -58,6 +58,42 @@
    "dep_ad": "Alanyaspor",
    "hafta": "16. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/galatasaray-riaqqurF/alanyaspor-IcN8oPcJ/haberler/?mid=M5pSxDNk",
+   "onizleme": false,
+   "eksik": []
+  },
+  {
+   "mid": "I9elpeVF",
+   "tarih": "2026-12-20 10:30",
+   "ev": "Genclerbirligi",
+   "dep": "Corum",
+   "ev_ad": "Gençlerbirliği",
+   "dep_ad": "Çorum",
+   "hafta": "16. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/genclerbirligi-GOPqBIRK/corum-fk-0vne21BK/haberler/?mid=I9elpeVF",
+   "onizleme": false,
+   "eksik": []
+  },
+  {
+   "mid": "zTzMbfp9",
+   "tarih": "2026-12-20 13:00",
+   "ev": "Samsunspor",
+   "dep": "Gaziantep",
+   "ev_ad": "Samsunspor",
+   "dep_ad": "Gaziantep FK",
+   "hafta": "16. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/samsunspor-pSc6z7bf/gaziantep-fk-ITkIKZ7q/haberler/?mid=zTzMbfp9",
+   "onizleme": false,
+   "eksik": []
+  },
+  {
+   "mid": "8Mrzyih2",
+   "tarih": "2026-12-20 16:00",
+   "ev": "Besiktas",
+   "dep": "Rizespor",
+   "ev_ad": "Beşiktaş",
+   "dep_ad": "Rizespor",
+   "hafta": "16. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/besiktas-IDmErJCR/rizespor-EFRnJdkr/haberler/?mid=8Mrzyih2",
    "onizleme": false,
    "eksik": []
   }
