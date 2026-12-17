@@ -1,5 +1,5 @@
 {
- "cekildi": "2026-12-16 16:07 UTC",
+ "cekildi": "2026-12-17 11:50 UTC",
  "maclar": [
   {
    "mid": "AqhtnH03",
@@ -10,7 +10,7 @@
    "dep_ad": "Göztepe",
    "hafta": "16. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/amedspor-EHdgkFvm/goztepe-0MJlDkrA/haberler/?mid=AqhtnH03",
-   "onizleme": false,
+   "onizleme": true,
    "eksik": []
   },
   {
@@ -22,7 +22,7 @@
    "dep_ad": "Fenerbahçe",
    "hafta": "16. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/kasimpasa-dOlaIG4l/fenerbahce-MsbmracL/haberler/?mid=QsmmQZwp",
-   "onizleme": false,
+   "onizleme": true,
    "eksik": []
   },
   {
@@ -34,8 +34,21 @@
    "dep_ad": "Eyüpspor",
    "hafta": "16. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/konyaspor-YazuCbCE/eyupspor-276zKCgt/haberler/?mid=QZbdrZaS",
-   "onizleme": false,
-   "eksik": []
+   "onizleme": true,
+   "eksik": [
+    {
+     "takim": null,
+     "oyuncu": "Bilal Boutobba",
+     "durum": "supheli",
+     "neden": "sakatlık"
+    },
+    {
+     "takim": null,
+     "oyuncu": "Konrad Michalak",
+     "durum": "supheli",
+     "neden": "sakatlık"
+    }
+   ]
   },
   {
    "mid": "Ik5fOD8d",
