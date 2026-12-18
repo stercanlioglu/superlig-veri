@@ -1,5 +1,5 @@
 {
- "cekildi": "2026-12-17 11:50 UTC",
+ "cekildi": "2026-12-18 11:30 UTC",
  "maclar": [
   {
    "mid": "AqhtnH03",
@@ -59,7 +59,7 @@
    "dep_ad": "Erzurumspor",
    "hafta": "16. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/basaksehir-YqP5NmC1/erzurumspor-fk-xQZ3CpVE/haberler/?mid=Ik5fOD8d",
-   "onizleme": false,
+   "onizleme": true,
    "eksik": []
   },
   {
@@ -71,8 +71,15 @@
    "dep_ad": "Alanyaspor",
    "hafta": "16. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/galatasaray-riaqqurF/alanyaspor-IcN8oPcJ/haberler/?mid=M5pSxDNk",
-   "onizleme": false,
-   "eksik": []
+   "onizleme": true,
+   "eksik": [
+    {
+     "takim": null,
+     "oyuncu": "Yusuf Ozdemir",
+     "durum": "yok",
+     "neden": "sakatlık"
+    }
+   ]
   },
   {
    "mid": "I9elpeVF",
@@ -107,6 +114,18 @@
    "dep_ad": "Rizespor",
    "hafta": "16. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/besiktas-IDmErJCR/rizespor-EFRnJdkr/haberler/?mid=8Mrzyih2",
+   "onizleme": false,
+   "eksik": []
+  },
+  {
+   "mid": "KrLFrrfB",
+   "tarih": "2026-12-21 17:00",
+   "ev": "Trabzonspor",
+   "dep": "Kocaelispor",
+   "ev_ad": "Trabzonspor",
+   "dep_ad": "Kocaelispor",
+   "hafta": "16. Maç Günü",
+   "url": "https://www.livesport.com/tr/mac/futbol/trabzonspor-MmsYDc03/kocaelispor-hfvQIzKf/haberler/?mid=KrLFrrfB",
    "onizleme": false,
    "eksik": []
   }
