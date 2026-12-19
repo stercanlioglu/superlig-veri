@@ -1,55 +1,6 @@
 {
- "cekildi": "2026-12-18 11:30 UTC",
+ "cekildi": "2026-12-19 10:55 UTC",
  "maclar": [
-  {
-   "mid": "AqhtnH03",
-   "tarih": "2026-12-18 17:00",
-   "ev": "Amedspor",
-   "dep": "Goztep",
-   "ev_ad": "Amedspor",
-   "dep_ad": "Göztepe",
-   "hafta": "16. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/amedspor-EHdgkFvm/goztepe-0MJlDkrA/haberler/?mid=AqhtnH03",
-   "onizleme": true,
-   "eksik": []
-  },
-  {
-   "mid": "QsmmQZwp",
-   "tarih": "2026-12-18 17:00",
-   "ev": "Kasimpasa",
-   "dep": "Fenerbahce",
-   "ev_ad": "Kasımpaşa",
-   "dep_ad": "Fenerbahçe",
-   "hafta": "16. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/kasimpasa-dOlaIG4l/fenerbahce-MsbmracL/haberler/?mid=QsmmQZwp",
-   "onizleme": true,
-   "eksik": []
-  },
-  {
-   "mid": "QZbdrZaS",
-   "tarih": "2026-12-19 10:30",
-   "ev": "Konyaspor",
-   "dep": "Eyupspor",
-   "ev_ad": "Konyaspor",
-   "dep_ad": "Eyüpspor",
-   "hafta": "16. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/konyaspor-YazuCbCE/eyupspor-276zKCgt/haberler/?mid=QZbdrZaS",
-   "onizleme": true,
-   "eksik": [
-    {
-     "takim": null,
-     "oyuncu": "Bilal Boutobba",
-     "durum": "supheli",
-     "neden": "sakatlık"
-    },
-    {
-     "takim": null,
-     "oyuncu": "Konrad Michalak",
-     "durum": "supheli",
-     "neden": "sakatlık"
-    }
-   ]
-  },
   {
    "mid": "Ik5fOD8d",
    "tarih": "2026-12-19 13:00",
@@ -90,7 +41,7 @@
    "dep_ad": "Çorum",
    "hafta": "16. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/genclerbirligi-GOPqBIRK/corum-fk-0vne21BK/haberler/?mid=I9elpeVF",
-   "onizleme": false,
+   "onizleme": true,
    "eksik": []
   },
   {
