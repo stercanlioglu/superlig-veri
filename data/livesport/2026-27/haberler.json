@@ -1,49 +1,6 @@
 {
- "cekildi": "2026-12-19 10:55 UTC",
+ "cekildi": "2026-12-20 10:59 UTC",
  "maclar": [
-  {
-   "mid": "Ik5fOD8d",
-   "tarih": "2026-12-19 13:00",
-   "ev": "Buyuksehyr",
-   "dep": "Erzurum BB",
-   "ev_ad": "Başakşehir",
-   "dep_ad": "Erzurumspor",
-   "hafta": "16. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/basaksehir-YqP5NmC1/erzurumspor-fk-xQZ3CpVE/haberler/?mid=Ik5fOD8d",
-   "onizleme": true,
-   "eksik": []
-  },
-  {
-   "mid": "M5pSxDNk",
-   "tarih": "2026-12-19 16:00",
-   "ev": "Galatasaray",
-   "dep": "Alanyaspor",
-   "ev_ad": "Galatasaray",
-   "dep_ad": "Alanyaspor",
-   "hafta": "16. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/galatasaray-riaqqurF/alanyaspor-IcN8oPcJ/haberler/?mid=M5pSxDNk",
-   "onizleme": true,
-   "eksik": [
-    {
-     "takim": null,
-     "oyuncu": "Yusuf Ozdemir",
-     "durum": "yok",
-     "neden": "sakatlık"
-    }
-   ]
-  },
-  {
-   "mid": "I9elpeVF",
-   "tarih": "2026-12-20 10:30",
-   "ev": "Genclerbirligi",
-   "dep": "Corum",
-   "ev_ad": "Gençlerbirliği",
-   "dep_ad": "Çorum",
-   "hafta": "16. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/genclerbirligi-GOPqBIRK/corum-fk-0vne21BK/haberler/?mid=I9elpeVF",
-   "onizleme": true,
-   "eksik": []
-  },
   {
    "mid": "zTzMbfp9",
    "tarih": "2026-12-20 13:00",
@@ -53,8 +10,15 @@
    "dep_ad": "Gaziantep FK",
    "hafta": "16. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/samsunspor-pSc6z7bf/gaziantep-fk-ITkIKZ7q/haberler/?mid=zTzMbfp9",
-   "onizleme": false,
-   "eksik": []
+   "onizleme": true,
+   "eksik": [
+    {
+     "takim": null,
+     "oyuncu": "Trivante Stewart",
+     "durum": "yok",
+     "neden": "sakatlık"
+    }
+   ]
   },
   {
    "mid": "8Mrzyih2",
@@ -65,7 +29,7 @@
    "dep_ad": "Rizespor",
    "hafta": "16. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/besiktas-IDmErJCR/rizespor-EFRnJdkr/haberler/?mid=8Mrzyih2",
-   "onizleme": false,
+   "onizleme": true,
    "eksik": []
   },
   {
