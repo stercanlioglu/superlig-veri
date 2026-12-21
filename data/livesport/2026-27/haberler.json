@@ -1,37 +1,6 @@
 {
- "cekildi": "2026-12-20 10:59 UTC",
+ "cekildi": "2026-12-21 13:10 UTC",
  "maclar": [
-  {
-   "mid": "zTzMbfp9",
-   "tarih": "2026-12-20 13:00",
-   "ev": "Samsunspor",
-   "dep": "Gaziantep",
-   "ev_ad": "Samsunspor",
-   "dep_ad": "Gaziantep FK",
-   "hafta": "16. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/samsunspor-pSc6z7bf/gaziantep-fk-ITkIKZ7q/haberler/?mid=zTzMbfp9",
-   "onizleme": true,
-   "eksik": [
-    {
-     "takim": null,
-     "oyuncu": "Trivante Stewart",
-     "durum": "yok",
-     "neden": "sakatlık"
-    }
-   ]
-  },
-  {
-   "mid": "8Mrzyih2",
-   "tarih": "2026-12-20 16:00",
-   "ev": "Besiktas",
-   "dep": "Rizespor",
-   "ev_ad": "Beşiktaş",
-   "dep_ad": "Rizespor",
-   "hafta": "16. Maç Günü",
-   "url": "https://www.livesport.com/tr/mac/futbol/besiktas-IDmErJCR/rizespor-EFRnJdkr/haberler/?mid=8Mrzyih2",
-   "onizleme": true,
-   "eksik": []
-  },
   {
    "mid": "KrLFrrfB",
    "tarih": "2026-12-21 17:00",
@@ -41,7 +10,7 @@
    "dep_ad": "Kocaelispor",
    "hafta": "16. Maç Günü",
    "url": "https://www.livesport.com/tr/mac/futbol/trabzonspor-MmsYDc03/kocaelispor-hfvQIzKf/haberler/?mid=KrLFrrfB",
-   "onizleme": false,
+   "onizleme": true,
    "eksik": []
   }
  ]
